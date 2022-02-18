@@ -11,3 +11,12 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+.NavBar {
+  background: linear-gradient( 315deg, rgb(37,126,205) 0%, rgb(0,64,128) 100%) !important;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  z-index: 99999;
+  position: relative;
+  margin-bottom: -10px;
+}
